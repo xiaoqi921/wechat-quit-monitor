@@ -1,0 +1,7 @@
+{
+  "groups": ["测试群"],
+  "region": null,
+  "scan_interval_seconds": 3,
+  "confidence_threshold": 0.55,
+  "dedupe_minutes": 10
+}
